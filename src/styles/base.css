@@ -260,6 +260,7 @@ code, pre, .mono { font-family: var(--mono); }
   border: 1px solid var(--honey-border);
   font-family: var(--mono);
   letter-spacing: 0;
+  white-space: nowrap;
 }
 
 .nav-links {
@@ -410,6 +411,7 @@ code, pre, .mono { font-family: var(--mono); }
   border-radius: 5px;
   letter-spacing: 0.03em;
   flex-shrink: 0;
+  white-space: nowrap;
   text-transform: uppercase;
 }
 
@@ -425,7 +427,10 @@ code, pre, .mono { font-family: var(--mono); }
   padding: 2.5px 9px;
   border-radius: 6px;
   font-size: 12.5px;
+  line-height: 1.35;
   font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
   background: var(--card-sub);
   border: 1px solid var(--line);
   color: var(--ink-2);
