@@ -50,7 +50,7 @@ export function renderLanding(container: HTMLElement, _data: SiteData): void {
           </a>
           <a class="pillar" href="#/docs/configuration">
             <div class="pillar-head">${icon('sliders', 15)}<span>一体化 WebUI</span></div>
-            <p>扫码登录、网络配置热生效、实时日志与在线接口调试，打开浏览器即管。</p>
+            <p>内置实时聊天、扫码登录、网络配置热生效、运行日志与在线接口调试，开箱即管。</p>
           </a>
         </section>
 
