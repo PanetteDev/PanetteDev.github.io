@@ -94,6 +94,7 @@ export type StudioEntry = ActionItem | DirectEndpoint | PushEvent;
 
 export interface SegmentItem {
   type: string;
+  title: string;
   fields: string;
   desc: string;
   example: Record<string, unknown>;

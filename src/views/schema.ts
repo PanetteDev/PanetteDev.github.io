@@ -72,9 +72,9 @@ export function renderSchema(container: HTMLElement, data: SiteData): void {
         <div>
           <div class="schema-detail-title">
             <span class="pill ${direction === 'recv' ? 'pill-info' : 'pill-ok'} mono">${esc(seg.type)}</span>
-            <h3>${esc(seg.desc)}</h3>
+            <h3>${esc(seg.title)}</h3>
           </div>
-          <p class="schema-detail-desc">${direction === 'recv' ? '入站消息事件中的消息段结构' : '调用 send_*_msg 时传入的消息段结构'}</p>
+          <p class="schema-detail-desc">${esc(seg.desc)}</p>
         </div>
         <button type="button" class="btn btn-secondary btn-xs" data-copy-json="${esc(JSON.stringify(seg.example, null, 2))}">${icon('copy', 12)}<span>复制示例</span></button>
       </div>
@@ -140,7 +140,7 @@ export function renderSchema(container: HTMLElement, data: SiteData): void {
                   <button type="button" class="schema-list-item ${seg.type === current.type ? 'active' : ''}" data-pick-seg="${esc(seg.type)}">
                     <span class="schema-list-row">
                       <code class="schema-seg-tag">${esc(seg.type)}</code>
-                      <span class="schema-list-title">${esc(seg.desc)}</span>
+                      <span class="schema-list-title">${esc(seg.title)}</span>
                     </span>
                   </button>`,
               )
