@@ -20,6 +20,10 @@ function readText(relPath) {
   return fs.readFileSync(path.join(REPO_ROOT, relPath), 'utf8').replace(/\r\n/g, '\n');
 }
 
+const APP_VERSION = fs.existsSync(path.join(REPO_ROOT, 'server/package.json'))
+  ? JSON.parse(readText('server/package.json')).version
+  : '1.1.0';
+
 function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
 }
@@ -489,13 +493,13 @@ function buildDefaultRequestBody(actionName, params) {
 
 function buildMockResponse(action) {
   const presets = {
-    get_version_info: { app_name: 'Panette', app_version: '1.0.0-rc.1', protocol_version: 'v11' },
+    get_version_info: { app_name: 'Panette', app_version: APP_VERSION, protocol_version: 'v11' },
     get_login_info: { user_id: 10000, nickname: '小面包', uid: 'u_demo_panette' },
     get_status: {
       online: true,
       good: true,
       app_name: 'Panette',
-      app_version: '1.0.0-rc.1',
+      app_version: APP_VERSION,
       health: { ready: true, mode: 'packet' },
       transport: { addresses: [{ address: '0.0.0.0:3001', clients: 1 }], reverse: [] },
     },
@@ -826,7 +830,7 @@ const DIRECT_ENDPOINTS = [
     returns: 'HTTP 200 表示健康；HTTP 503 表示探活异常；信息不足时 ok 为 null',
     notes: '直接访问 OneBot HTTP 端口（默认 3001），不走 OneBot 动作封装格式。',
     exampleBody: null,
-    mockResponse: { ok: true, online: true, app: 'Panette', version: '1.0.0-rc.1' },
+    mockResponse: { ok: true, online: true, app: 'Panette', version: APP_VERSION },
   },
   {
     id: 'http_metrics',

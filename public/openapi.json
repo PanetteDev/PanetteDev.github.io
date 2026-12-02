@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Panette OneBot v11 API",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "summary": "QQ NT OneBot v11 协议端公开接口、直连运维端点与事件上报（Webhooks）规范",
     "description": "可直接导入 Apifox / Postman / Insomnia。包含全部公开 OneBot v11 动作（POST /{action}）、运维与媒体直连端点（/healthz, /metrics, /voice/*），以及 OpenAPI 3.1 原生 webhooks 主动上报事件模型。",
     "license": {
@@ -40,7 +40,7 @@
                   "ok": true,
                   "online": true,
                   "app": "Panette",
-                  "version": "1.0.0-rc.1"
+                  "version": "1.1.0"
                 }
               }
             }
@@ -206,7 +206,7 @@
                     "online": true,
                     "good": true,
                     "app_name": "Panette",
-                    "app_version": "1.0.0-rc.1",
+                    "app_version": "1.1.0",
                     "health": {
                       "ready": true,
                       "mode": "packet"
@@ -262,7 +262,7 @@
                   "retcode": 0,
                   "data": {
                     "app_name": "Panette",
-                    "app_version": "1.0.0-rc.1",
+                    "app_version": "1.1.0",
                     "protocol_version": "v11"
                   },
                   "message": ""
@@ -8249,7 +8249,7 @@
                     ],
                     "private_rkey": "&rkey=DEMO_PRIVATE_RKEY",
                     "group_rkey": "&rkey=DEMO_GROUP_RKEY",
-                    "expired_time": 1795882737
+                    "expired_time": 1796218879
                   },
                   "message": ""
                 }
